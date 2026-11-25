@@ -1,8 +1,8 @@
 <?php
 use App\Http\Controllers\BeritaController;
+use App\Http\Controllers\MahasiswaController;
 use App\Models\Berita;
 use Illuminate\Support\Facades\Route;
-
 
 Route::get('/', function () {
     return view('home', [
@@ -31,3 +31,5 @@ Route::get('/kontak', function () {
         "title" => "Contact"
     ]);
 });
+
+Route::get('/datamahasiswa', [MahasiswaController::class, 'index'])->name('datamhs');

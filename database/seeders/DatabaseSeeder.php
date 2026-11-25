@@ -20,4 +20,6 @@ class DatabaseSeeder extends Seeder
       Berita::factory(5)->create();
     }
 
+    
+
 }
